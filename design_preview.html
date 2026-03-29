@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aperçu Design - Magasin</title>
+    <!-- On pointe directement vers le CSS local -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Simulation du body flex pour le footer sticky */
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2><a href="#">Gestion Stock</a></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Accueil</a></li>
+                <li><a href="#">Produits</a></li>
+                <li><a href="#">Familles</a></li>
+                <li><a href="#">Admin</a></li>
+                <li><a href="#" class="btn btn-sm btn-danger" style="color: white;">Déconnexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Simulation du contenu de la page d'accueil -->
+        <section class="hero">
+            <div class="card">
+                <h1>Gestion de Stock - Magasin</h1>
+                <p>Bienvenue sur l'application de gestion d'inventaire.</p>
+                <p>Ceci est un aperçu statique du nouveau design "Premium".</p>
+
+                <div style="margin-top: 2rem;">
+                    <a href="#" class="btn">Voir les Produits</a>
+                    <a href="#" class="btn btn-secondary" style="margin-left: 10px;">Administration</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulation d'un formulaire pour montrer le style -->
+        <div class="card" style="margin-top: 2rem; max-width: 600px;">
+            <h2>Exemple de Formulaire</h2>
+            <form onsubmit="return false;">
+                <div class="form-group">
+                    <label>Nom du Produit</label>
+                    <input type="text" placeholder="Ex: Laptop Pro">
+                </div>
+                <div class="form-group">
+                    <label>Catégorie</label>
+                    <select>
+                        <option>Électronique</option>
+                        <option>Vêtements</option>
+                    </select>
+                </div>
+                <button class="btn">Enregistrer</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Application Magasin. Design Premium.</p>
+    </footer>
+</body>
+
+</html>

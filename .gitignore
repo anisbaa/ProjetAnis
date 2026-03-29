@@ -1,0 +1,13 @@
+# PHP common ignores
+.env
+/vendor/
+composer.lock
+*.log
+
+# IDE ignores
+.idea/
+.vscode/
+
+# OS ignores
+Thumbs.db
+.DS_Store
